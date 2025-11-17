@@ -3,7 +3,7 @@ import asyncio
 from typing import Optional
 from datetime import datetime
 from mcp.server.fastmcp import FastMCP
-from .baostock_api import BaoStockAPI
+from mcp_baostock_server.baostock_api import BaoStockAPI
 # 配置日志
 logging.basicConfig(
     level=logging.DEBUG,
@@ -95,7 +95,7 @@ async def run_server():
     try:
         # 启动 MCP 服务器
         logger.info("正在启动 MCP BaoStock 服务器...")
-        await mcp.run_sse_async()
+        await mcp.run_stdio_async()
     except KeyboardInterrupt:
         logger.info("Server stopped by user")
         await mcp.shutdown()

@@ -1,5 +1,5 @@
 [project]
-name = "mcp-baostock-server"
+name = "iflow-mcp_mcp-baostock-server"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
